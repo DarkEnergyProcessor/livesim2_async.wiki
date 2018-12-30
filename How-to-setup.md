@@ -1,7 +1,7 @@
 How To Setup
 ============
 
-This page will guide you step-by-step how to run DEPLS2 for the first time. The key of getting DEPLS2 run is not hard, but not easy either.
+This page will guide you step-by-step how to run Live Simulator: 2 for the first time. The key of getting DEPLS2 run is not hard, but not easy either.
 
 System Requirements
 -------------------
@@ -22,7 +22,7 @@ Before you proceed, make sure your device comply these requirements
 
 * Android: Android 4.1 or above.
 
-* **iOS: Not supported!** (there's plan to support this in the future).
+* **iOS: Not supported!** (there's plan to support this in the future, probably at 2019).
 
 Download
 --------
@@ -31,10 +31,8 @@ For Windows and Android, just grab the [latest release](https://github.com/MikuA
 
 For Linux and macOS, see below.
 
-Getting LOVE2D (advanced)
--------------------------
-
-If your device comply with requirements above, then proceed.
+Getting LOVE (advanced)
+-----------------------
 
 This process is not required for Windows and Android version, where you can just grab [latest release](https://github.com/MikuAuahDark/livesim2/releases/latest) for such platform, but if you want to test the `master` branch, you need LOVE 0.10.0 or later. LOVE 11.2 is strongly recommended.
 
