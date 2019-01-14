@@ -26,7 +26,7 @@ Live Simulator: 2 is designed to support **ANY** refresh rate in mind, so yes, g
 
 Does it support touchscreen in Desktop?
 ---------------------------------------
-Yes. If you're using Windows tablet PC (as long as it runs x86/64), then it should work. Touchscreen support in Linux may depends on distro, driver, and luck, so your mileage may vary.
+Yes. If you're using Windows tablet PC (as long as it runs x86/64), then it should work. Touchscreen support in Linux may depends on distro, driver, luck, and current phase of the moon, so your mileage may vary.
 
 iOS release when?
 -----------------
