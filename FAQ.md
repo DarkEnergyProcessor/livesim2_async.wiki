@@ -35,3 +35,9 @@ I don't have money to sign the app for iOS, but someone is actually planning to 
 Discord server link?
 --------------------
 [It's in the main repo page](https://discord.gg/NgUgnWB)
+
+What LOVE version does Live Simulator: 2 uses?
+--------------------
+Live Simulator: 2 requires LOVE 0.10.0 or later, although it can run in 11.2 and later version (hopefully with minor changes).
+
+All platforms, except Linux uses unofficial LOVE 11.3 (https://bitbucket.org/rude/love/commits/1d650bf)
