@@ -2,7 +2,7 @@ Some random Frequently Asked Questions probably.
 
 How much it did cost?
 ---------------------
-Nothing. This app is free, but donation is appreciated (soon).
+Nothing. This app is free, but supporting the app is appreciated.
 
 Do I need internet connection?
 ------------------------------
@@ -10,7 +10,7 @@ In short, no. If you need to get beatmaps, you need internet to download it. Oth
 
 Do you put any analytics?
 -------------------------
-No. None at all.
+No. None at all. No tracking shit. No monetization shit. No ads, and stuff equivalent. That's why your support is encouraged.
 
 What are the note speed equivalent in SIF?
 ------------------------------------------
@@ -26,11 +26,11 @@ Live Simulator: 2 is designed to support **ANY** refresh rate in mind, so yes, g
 
 Does it support touchscreen in Desktop?
 ---------------------------------------
-Yes. If you're using Windows tablet PC (as long as it runs x86/64), then it should work. Touchscreen support in Linux may depends on distro, driver, luck, and current phase of the moon, so your mileage may vary.
+Yes, however touchscreen support in Linux may depends on distro, driver, luck, and current phase of the moon, so your mileage may vary.
 
-iOS release when?
------------------
-I don't have money to sign the app for iOS, but someone is actually planning to have this available for iOS. Stay tuned.
+How's the status of iOS release?
+--------------------------------
+It was available for a while but it gets pulled due to technical reasons. It may available back on v4.0.0 release.
 
 Discord server link?
 --------------------
@@ -38,6 +38,22 @@ Discord server link?
 
 What LOVE version does Live Simulator: 2 uses?
 --------------------
-Live Simulator: 2 requires LOVE 0.10.0 or later, although it can run in 11.2 and later version (hopefully with minor changes).
+Live Simulator: 2 requires LOVE 0.10.0 or later, although it can run in 11.2 and later version (hopefully with minor changes). All platforms, except Linux uses unofficial [modified LOVE 11.3](https://github.com/MikuAuahDark/livesim3-love).
 
-All platforms, except Linux uses unofficial LOVE 11.3 (https://bitbucket.org/rude/love/commits/1d650bf)
+How can I support the project?
+------------------------------
+From hardest to easiest:
+
+* Contribute to the codebase.
+
+* Send me money into my PayPal. The E-mail address is listed in [my](https://github.com/MikuAuahDark) GitHub profile.
+
+* Send suggestion to the project. For feature request, I'll decide if it's not comlex enough to implement.
+
+* Help translating the game to different languages.
+
+* Make custom beatmap videos using this live simulator rendering mode (4k is supported!).
+
+* Tell your friend about this live simulator.
+
+* Use this live simulator.
