@@ -40,6 +40,28 @@ What LOVE version does Live Simulator: 2 uses?
 --------------------
 Live Simulator: 2 requires LOVE 0.10.0 or later, although it can run in 11.2 and later version (hopefully with minor changes). All platforms, except Linux uses unofficial [modified LOVE 11.3](https://github.com/MikuAuahDark/livesim3-love).
 
+How to add custom units?
+------------------------
+
+Remember that custom units are just decoration purpose. Here are the steps:
+
+1. Open https://card.lovelivesupport.com/
+
+2. Choose the card you want to download its icon
+
+3. Scroll down and you'll find the unit icon (without rarity frame).
+
+4. Save/download that unit icon. The size should be 128x128px PNG.
+
+5. Move it to Live Simulator: 2 `unit_icon` directory.
+   * Windows: `<game installation>/unit_icon`. You may want to create the directory if it doesn't exist.
+   * Android: `Storage/Android/data/com.npdep.livesim2/files/save/DEPLS/unit_icon`
+   * For other platforms, see [love.filesystem](https://love2d.org/wiki/love.filesystem)
+
+6. Open Live Simulator: 2, select change units, click the lane you want to change, then select your new icon.
+
+7. Once you changed the necessary lanes, click SAVE or ypu'll lose your changes.
+
 How can I support the project?
 ------------------------------
 From hardest to easiest:
