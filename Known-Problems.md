@@ -9,7 +9,7 @@ Some graphics drivers doesn't support the usage of R8 single-channel texture (sh
 
 Performance Problems in Some GPUs When Using LOVE 11.2 and Earlier
 -----
-Version: v2.0.0
+Version: v2.0.0  
 Fixed In: v4.0.0-beta3/v3.0.7?
 
 See love2d/love@1896f82. Live Simulator: 2 workaround this by backporting LOVE 11.3 shader stage code and inject it to LOVE code.
