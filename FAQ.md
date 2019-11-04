@@ -68,13 +68,13 @@ From hardest to easiest:
 
 * Contribute to the codebase.
 
-* Send me money into my PayPal. The E-mail address is listed in [my](https://github.com/MikuAuahDark) GitHub profile.
+* Sponsor the repository.
 
 * Send suggestion to the project. For feature request, I'll decide if it's not comlex enough to implement.
 
-* Help translating the game to different languages.
-
 * Make custom beatmap videos using this live simulator rendering mode (4k is supported!).
+
+* Help translating the game to different languages.
 
 * Tell your friend about this live simulator.
 
