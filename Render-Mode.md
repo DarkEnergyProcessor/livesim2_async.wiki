@@ -1,4 +1,4 @@
-Live Simulator: 2 (we'll refer to this as LS2 from lateron) has a feature called "render mode" which act as offline, non-realtime autoplay of beatmap and encodes it to video and audio file. This allows you to record the whole autoplay footage of your beatmap which guarantee no stuttering occurs during the process, with expense of taking long time to complete.
+Live Simulator: 2 (we'll refer to this as LS2 from later on) has a feature called "render mode" which act as offline, non-realtime autoplay of beatmap and encodes it to video and audio file. This allows you to record the whole autoplay footage of your beatmap which guarantee no stuttering occurs during the process, with expense of taking long time to complete.
 
 Since v3.0.0, render mode is no longer limited to your desktop resolution, which means you can render to 8K resolution even if your desktop is only 720p, provided you have time and powerful CPU to do so.
 
@@ -22,13 +22,13 @@ Usage
 
 LS2 has these command-line options for the render mode feature:
 
-* -render <video> <audio>: Render beatmap to <video> and <audio>. Video will be either H.264, vp9, or mpeg4 in Matroska container and audio is in WAV format. FFmpeg libraries must be installed to use this feature! This option triggers the rendering mode, forcing autoplay and start the LS2 in 60 FPS timestep.
+* `-render <video> <audio>` Render beatmap to <video> and <audio>. Video will be either H.264, vp9, or mpeg4 in Matroska container and audio is in WAV format. FFmpeg libraries must be installed to use this feature! This option triggers the rendering mode, forcing autoplay and start the LS2 in 60 FPS timestep.
 
-* -renderfxaa: Apply Fast Approximate Anti-Aliasing to the whole screen while rendering to video file. This will soften hard edges of the resulting video but slightly making the rendering slower.
+* `-renderfxaa` Apply Fast Approximate Anti-Aliasing to the whole screen while rendering to video file. This will soften hard edges of the resulting video but slightly making the rendering slower.
 
-* -renderheight <height>: Set video rendering height. This determines how big the video height will be.
+* `-renderheight <height>` Set video rendering height. This determines how big the video height will be.
 
-* -renderwidth <width>: Set video rendering width. This determines how big the video height will be.
+* `-renderwidth <width>` Set video rendering width. This determines how big the video height will be.
 
 If used with `-replay` option, you can render your replays to video.
 
