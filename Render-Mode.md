@@ -5,9 +5,11 @@ Since v3.0.0, render mode is no longer limited to your desktop resolution, which
 Prerequisites
 -----
 
-To use "render mode", you need FFmpeg shared libraries installed, and additionally if you're running LS2 from source (which is almost all cases in Linux and some cases in Windows), you need to compile [Live Simulator: 2 Extensions](https://github.com/MikuAuahDark/ls2x) Lua module (we'll refer to this as LS2X from now on) from source which in turns need FFmpeg development libraries. In Linux, you just have to install FFmpeg development libraries which will do everything for you. In Windows when running Ls2 directly from source using LÖVE, you need both shared and development libraries from [Zeranoe](https://ffmpeg.zeranoe.com/builds/). Note that the bitness must match. If you're using 64-bit LÖVE, you have to use 64-bit libraries!
+To use "render mode", you need FFmpeg shared libraries installed, and additionally if you're running LS2 from source (which is almost all cases in Linux and some cases in Windows), you need to compile [Live Simulator: 2 Extensions](https://github.com/MikuAuahDark/ls2x) Lua module (we'll refer to this as LS2X from now on) from source which in turns need FFmpeg development libraries. In Linux, you just have to install FFmpeg development libraries which will do everything for you. In Windows when running LS2 directly from source using LÖVE, you need both shared and development libraries from [Zeranoe](https://ffmpeg.zeranoe.com/builds/). Note that the bitness must match. If you're using 64-bit LÖVE, you have to use 64-bit libraries!
 
-**Note for Linux:** Some Linux distros may not have FFmpeg in their repositories. Instead, they have "libav" which is a fork of FFmpeg. That fork of FFmpeg is **not supported by LS2X**, thus making "render mode" unsupported in those Linux distros.
+**Note for Linux:** Some Linux distros may not have FFmpeg in their repositories. Instead, they have "libav" which is a fork of FFmpeg. **That fork of FFmpeg is not supported by LS2X**, thus making "render mode" unsupported in those Linux distros unless you compile FFmpeg itself from source.
+
+**Also Note for Linux:** LS2X needs somewhat recent version of FFmpeg. Some distros may ship with very old version of FFmpeg like v3.1 or earlier. **That version is not supported by LS2X**, thus making "render mode" unsupported in those Linux distros unless you compile FFmpeg itself from source.
 
 After LS2X and/or FFmpeg shared libraries is available:
 
@@ -22,7 +24,7 @@ Usage
 
 LS2 has these command-line options for the render mode feature:
 
-* `-render <video> <audio>` Render beatmap to <video> and <audio>. Video will be either H.264, vp9, or mpeg4 in Matroska container and audio is in WAV format. FFmpeg libraries must be installed to use this feature! This option triggers the rendering mode, forcing autoplay and start the LS2 in 60 FPS timestep.
+* `-render <video> <audio>` Render beatmap to `<video>` and `<audio>`. Video will be either H.264, vp9, or mpeg4 in Matroska container and audio is in WAV format. FFmpeg libraries must be installed to use this feature! This option triggers the rendering mode, forcing autoplay and start the LS2 in 60 FPS timestep.
 
 * `-renderfxaa` Apply Fast Approximate Anti-Aliasing to the whole screen while rendering to video file. This will soften hard edges of the resulting video but slightly making the rendering slower.
 
