@@ -24,7 +24,7 @@ Usage
 
 LS2 has these command-line options for the render mode feature:
 
-* `-render <video> <audio>` Render beatmap to `<video>` and `<audio>`. Video will be either H.264, vp9, or mpeg4 in Matroska container and audio is in WAV format. FFmpeg libraries must be installed to use this feature! This option triggers the rendering mode, forcing autoplay and start the LS2 in 60 FPS timestep.
+* `-render <video> <audio>` Render beatmap to `<video>` and `<audio>`. Video will be either H.264, vp9, or mpeg4 in Matroska container and audio is in WAV format. FFmpeg libraries must be installed to use this feature! This option triggers the rendering mode, forcing autoplay and start the LS2 in 60 FPS timestep. **Note that this option must be specified first before all options below take effect!**, so if you specify `-renderfxaa -render out.mkv out.wav`, the `-renderfxaa` flag (see below) will be ignored!
 
 * `-renderfxaa` Apply Fast Approximate Anti-Aliasing to the whole screen while rendering to video file. This will soften hard edges of the resulting video but slightly making the rendering slower.
 
