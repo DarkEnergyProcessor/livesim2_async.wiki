@@ -39,7 +39,7 @@ Example
 
 To render beatmap `~/time_lapse.ls2` at 4K resolution in Linux, execute this in terminal:
 ```
-$ love . -render ~/time_lapse_rendered.mkv ~/time_lapse_rendered.wav -renderwidth 3840 -renderheight 2160 ~/time_lapse.ls2
+$ love path/to/ls2 -render ~/time_lapse_rendered.mkv ~/time_lapse_rendered.wav -renderwidth 3840 -renderheight 2160 ~/time_lapse.ls2
 ```
 
 To render first beatmap in "time_lapse.ls2" which already exist in the beatmap directory at 1080p resolution with FXAA in Windows using LS2 binaries from releases, execute this in cmd:
@@ -58,4 +58,4 @@ Limitations
 
 * Video can be placed inside Matroska container or MP4 container depending on supported features in used FFmpeg libraries. Use FFmpeg's `ffprobe` command to detect the real container!
 
-* Output will always be 60 FPS video, although this limitation may be removed in the future.
+* Output will always be 60 FPS video (until v4.0).
