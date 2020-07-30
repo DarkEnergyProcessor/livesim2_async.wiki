@@ -3,7 +3,7 @@ This page will lists all problems known in Live Simulator: 2, ordered by their d
 Video Background error with "Invalid Operation"
 -----
 Version: [v3.0.0-beta1](https://github.com/MikuAuahDark/livesim2/releases/tag/v3.0.0-beta1)  
-Fixed In: [v3.0.3](https://github.com/MikuAuahDark/livesim2/tree/v3.0.3)
+Fixed In: [v3.0.3](https://github.com/MikuAuahDark/livesim2/releases/tag/v3.0.3)
 
 Some graphics drivers doesn't support the usage of R8 single-channel texture (Adreno 5xx and later GPUs). LÖVE 11.2 and earlier just check if it's either GL3 or GLES3 and assume R8 available, which is not the case. This has been fixed in LÖVE 11.3 at love2d/love@364718f, but since LS2 uses `master` branch of LÖVE, the fix can arrive earlier.
 
