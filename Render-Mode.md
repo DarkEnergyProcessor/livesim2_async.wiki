@@ -7,7 +7,7 @@ Prerequisites
 
 To use "render mode", you need FFmpeg shared libraries installed, and additionally if you're running LS2 from source (which is almost all cases in Linux and some cases in Windows), you need to compile [Live Simulator: 2 Extensions](https://github.com/MikuAuahDark/ls2x) Lua module (we'll refer to this as LS2X from now on) from source which in turns need FFmpeg development libraries. In Linux, you just have to install FFmpeg development libraries which will do everything for you. In Windows when running LS2 directly from source using LÖVE, you need both shared and development libraries from [gyan.dev](https://www.gyan.dev/ffmpeg/builds/). Note that the bitness must match. If you're using 64-bit LÖVE, you have to use 64-bit libraries! Furthermore in Windows, gyan.dev doesn't provide 32-bit builds so only 64-bit is supported.
 
-**Note for Linux:** Some Linux distros may not have FFmpeg in their repositories. Instead, they have "libav" which is a fork of FFmpeg. **That fork of FFmpeg is not supported by LS2X**, thus making "render mode" unsupported in those Linux distros unless you compile FFmpeg itself from source.
+**Note for Linux:** Some Linux distros may not have FFmpeg in their repositories. Instead, they have "avconv", fork of FFmpeg. **That fork of FFmpeg is not supported by LS2X**, thus making "render mode" unsupported in those Linux distros unless you compile FFmpeg itself from source.
 
 **Also Note for Linux:** LS2X needs somewhat recent version of FFmpeg. Some distros may ship with very old version of FFmpeg like v3.1 or earlier. **That version is not supported by LS2X**, thus making "render mode" unsupported in those Linux distros unless you compile FFmpeg itself from source.
 
