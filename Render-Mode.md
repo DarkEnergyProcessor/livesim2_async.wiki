@@ -9,7 +9,7 @@ To use "render mode", you need FFmpeg shared libraries installed, and additional
 
 **Note for Linux:** Some Linux distros may not have FFmpeg in their repositories. Instead, they have "avconv", fork of FFmpeg. **That fork of FFmpeg is not supported by LS2X**, thus making "render mode" unsupported in those Linux distros unless you compile FFmpeg itself from source.
 
-**Also Note for Linux:** LS2X needs somewhat recent version of FFmpeg. Some distros may ship with very old version of FFmpeg like v3.1 or earlier. **That version is not supported by LS2X**, thus making "render mode" unsupported in those Linux distros unless you compile FFmpeg itself from source.
+**Also Note for Linux:** LS2X needs somewhat recent version of FFmpeg (v3.2 or later, v4.x and v5.x is supported). Some distros may ship with very old version of FFmpeg like v3.1 or earlier. **That version is not supported by LS2X**, thus making "render mode" unsupported in those Linux distros unless you compile FFmpeg itself from source.
 
 After LS2X and/or FFmpeg shared libraries is available:
 
@@ -31,6 +31,10 @@ LS2 has these command-line options for the render mode feature:
 * `-renderheight <height>` Set video rendering height. This determines how big the video height will be.
 
 * `-renderwidth <width>` Set video rendering width. This determines how big the video height will be.
+
+* `-renderfps <fps>` (**v4.0**) Set video FPS. FPS must be divisible by `<rate>` of `-rendersrate` below. Default is 60.
+
+* `-rendersrate <rate>` (**v4.0**) Set audio sampling rate. Only supported in x86-64 Windows and Linux. Default is 48000.
 
 If used with `-replay` option, you can render your replays to video.
 
@@ -54,7 +58,7 @@ Limitations
 
 * Audio always be Wave audio, regardless of extension.
 
-* Audio always sampled at 44100Hz (until v3.0) or 48000Hz (since v3.0)
+* Audio always sampled at 44100Hz (before v3.0) or 48000Hz (v3.0 and later)
 
 * Video can be placed inside Matroska container or MP4 container depending on supported features in used FFmpeg libraries. Use FFmpeg's `ffprobe` command to detect the real container!
 
